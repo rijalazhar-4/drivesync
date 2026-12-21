@@ -1,0 +1,143 @@
+{
+  "valid": [
+    {
+      "name": "hello_request",
+      "header": {
+        "version": 1,
+        "flags": 0,
+        "opcode": 1,
+        "req_id": 1,
+        "status": 0,
+        "payload_len": 146
+      },
+      "payload_utf8": "{\"protocol_version\":1,\"device_uuid\":\"11111111-2222-4333-8444-555555555555\",\"device_name\":\"Win11-PC\",\"app_version\":\"0.1.0\",\"client_readonly\":false}",
+      "frame_hex": "445301000001000000010000000000927b2270726f746f636f6c5f76657273696f6e223a312c226465766963655f75756964223a2231313131313131312d323232322d343333332d383434342d353535353535353535353535222c226465766963655f6e616d65223a2257696e31312d5043222c226170705f76657273696f6e223a22302e312e30222c22636c69656e745f726561646f6e6c79223a66616c73657d"
+    },
+    {
+      "name": "ping_request",
+      "header": {
+        "version": 1,
+        "flags": 0,
+        "opcode": 2,
+        "req_id": 3,
+        "status": 0,
+        "payload_len": 0
+      },
+      "payload_hex": "",
+      "frame_hex": "44530100000200000003000000000000"
+    },
+    {
+      "name": "ping_response",
+      "header": {
+        "version": 1,
+        "flags": 1,
+        "opcode": 2,
+        "req_id": 3,
+        "status": 0,
+        "payload_len": 0
+      },
+      "payload_hex": "",
+      "frame_hex": "44530101000200000003000000000000"
+    },
+    {
+      "name": "read_request_gt_4gb",
+      "header": {
+        "version": 1,
+        "flags": 0,
+        "opcode": 262,
+        "req_id": 5,
+        "status": 0,
+        "payload_len": 16
+      },
+      "payload_hex": "0000002a000000012a05f20000040000",
+      "parsed": {
+        "handle_id": 42,
+        "offset": 5000000000,
+        "length": 262144
+      },
+      "frame_hex": "445301000106000000050000000000100000002a000000012a05f20000040000"
+    },
+    {
+      "name": "write_request",
+      "header": {
+        "version": 1,
+        "flags": 0,
+        "opcode": 263,
+        "req_id": 7,
+        "status": 0,
+        "payload_len": 22
+      },
+      "payload_hex": "0000002a0000000000000400447269766553796e6321",
+      "parsed": {
+        "handle_id": 42,
+        "offset": 1024,
+        "data_utf8": "DriveSync!"
+      },
+      "frame_hex": "445301000107000000070000000000160000002a0000000000000400447269766553796e6321"
+    },
+    {
+      "name": "write_response",
+      "header": {
+        "version": 1,
+        "flags": 1,
+        "opcode": 263,
+        "req_id": 7,
+        "status": 0,
+        "payload_len": 4
+      },
+      "payload_hex": "0000000a",
+      "parsed": {
+        "bytes_written": 10
+      },
+      "frame_hex": "445301010107000000070000000000040000000a"
+    },
+    {
+      "name": "event_push_status",
+      "header": {
+        "version": 1,
+        "flags": 2,
+        "opcode": 769,
+        "req_id": 0,
+        "status": 0,
+        "payload_len": 123
+      },
+      "payload_utf8": "{\"event\":\"status_update\",\"battery_pct\":84,\"is_charging\":false,\"storage_total\":128000000000,\"storage_available\":44900000000}",
+      "frame_hex": "4453010203010000000000000000007b7b226576656e74223a227374617475735f757064617465222c22626174746572795f706374223a38342c2269735f6368617267696e67223a66616c73652c2273746f726167655f746f74616c223a3132383030303030303030302c2273746f726167655f617661696c61626c65223a34343930303030303030307d"
+    },
+    {
+      "name": "stat_not_found_error",
+      "header": {
+        "version": 1,
+        "flags": 1,
+        "opcode": 258,
+        "req_id": 9,
+        "status": 1,
+        "payload_len": 0
+      },
+      "payload_hex": "",
+      "frame_hex": "44530101010200000009000100000000"
+    }
+  ],
+  "invalid": [
+    {
+      "name": "bad_magic",
+      "expected_error": "bad_magic",
+      "frame_hex": "44580100000200000001000000000000"
+    },
+    {
+      "name": "unsupported_version",
+      "expected_error": "unsupported_version",
+      "frame_hex": "44530200000200000001000000000000"
+    },
+    {
+      "name": "unknown_flags",
+      "expected_error": "unknown_flags",
+      "frame_hex": "44530104000200000001000000000000"
+    },
+    {
+      "name": "payload_too_large",
+      "expected_error": "payload_too_large",
+      "frame_hex": "44530100010700000001000000400001"
+    }
+  ]
+}

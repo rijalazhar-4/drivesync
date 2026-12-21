@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "DriveSync",
+  "version": "0.2.4",
+  "identifier": "dev.drivesync.app",
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "DriveSync",
+        "width": 780,
+        "height": 520,
+        "minWidth": 680,
+        "minHeight": 460,
+        "resizable": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "licenseFile": "../../LICENSE",
+    "resources": {
+      "../../THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+      "../../licenses/winfsp-rs-LGPL-3.0.md": "licenses/winfsp-rs-LGPL-3.0.md",
+      "../../licenses/winfsp-rs-GPL-3.0.md": "licenses/winfsp-rs-GPL-3.0.md"
+    },
+    "targets": ["nsis"],
+    "windows": {
+      "webviewInstallMode": { "type": "skip" },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["English", "Indonesian"],
+        "customLanguageFiles": { "Indonesian": "windows/Indonesian.nsh" },
+        "displayLanguageSelector": true,
+        "installerHooks": "windows/winfsp.nsh"
+      }
+    },
+    "icon": ["icons/icon.ico", "icons/icon.png"]
+  }
+}

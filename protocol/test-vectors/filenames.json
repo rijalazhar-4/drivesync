@@ -1,0 +1,76 @@
+{
+  "pua_roundtrip": [
+    {
+      "android": "normal_file.jpg",
+      "windows": "normal_file.jpg"
+    },
+    {
+      "android": "Foto Liburan 2026.png",
+      "windows": "Foto Liburan 2026.png"
+    },
+    {
+      "android": "IMG:2026*01?\"<a|b>.jpg",
+      "windows": "IMG202601ab.jpg"
+    },
+    {
+      "android": "note ",
+      "windows": "note"
+    },
+    {
+      "android": "draft.",
+      "windows": "draft"
+    },
+    {
+      "android": "a:b",
+      "windows": "ab"
+    }
+  ],
+  "case_collisions": [
+    {
+      "name": "three_way_case_collision",
+      "input_android_names": [
+        "foto.jpg",
+        "Foto.jpg",
+        "FOTO.JPG"
+      ],
+      "expected_mapping": {
+        "FOTO.JPG": "FOTO.JPG",
+        "Foto.jpg": "Foto~ds2.jpg",
+        "foto.jpg": "foto~ds3.jpg"
+      }
+    },
+    {
+      "name": "no_extension_collision",
+      "input_android_names": [
+        "readme",
+        "README"
+      ],
+      "expected_mapping": {
+        "README": "README",
+        "readme": "readme~ds2"
+      }
+    },
+    {
+      "name": "dotfile_collision",
+      "input_android_names": [
+        ".env",
+        ".ENV"
+      ],
+      "expected_mapping": {
+        ".ENV": ".ENV",
+        ".env": ".env~ds2"
+      }
+    },
+    {
+      "name": "pua_plus_collision",
+      "input_android_names": [
+        "a:b.txt",
+        "A:b.txt"
+      ],
+      "expected_mapping": {
+        "A:b.txt": "Ab.txt",
+        "a:b.txt": "ab~ds2.txt"
+      }
+    }
+  ]
+}

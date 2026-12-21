@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveSync</string>
+    <string name="clipboard_title">Clipboard Sync</string>
+    <string name="clipboard_hint">Enable the same direction on your PC. Keep DriveSync in focus for automatic sending, or use Send Clipboard from the notification or Quick Settings.</string>
+    <string name="clipboard_phone_to_pc">Phone → PC</string>
+    <string name="clipboard_pc_to_phone">PC → Phone</string>
+    <string name="clipboard_send">Send Clipboard</string>
+    <string name="clipboard_copy">Copy received clipboard</string>
+    <string name="clipboard_share_confirm">Send the selected text to your connected PC?</string>
+    <string name="clipboard_sent">Clipboard queued for your PC.</string>
+    <string name="clipboard_nothing_to_send">No supported clipboard item. Copy new text or an image and try again.</string>
+    <string name="clipboard_pc_unavailable">No Windows client is ready. Check that the drive is mounted and Phone → PC is enabled on Windows.</string>
+    <string name="clipboard_copied">Copied to the phone clipboard.</string>
+    <string name="clipboard_unavailable">Clipboard unavailable. Check the connection, sync settings, and clipboard content.</string>
+    <string name="notif_channel_name">DriveSync Server</string>
+    <string name="notif_channel_desc">Persistent status while Virtual Drive server is running</string>
+    <string name="notif_waiting">Waiting for PC connection…</string>
+    <string name="notif_connected">Connected to %1$s</string>
+    <string name="notif_speed">R %1$s/s · W %2$s/s</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_permission_revoked">Storage permission revoked. Server stopped.</string>
+    <string name="stage2_placeholder_status">DriveSync Server Core ready</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Set up DriveSync</string>
+    <string name="onboarding_subtitle">Grant these local permissions so Windows 11 can mount Internal Storage over Wi-Fi or Hotspot.</string>
+    <string name="perm_all_files_title">All Files Access</string>
+    <string name="perm_all_files_desc">Required to serve Internal Storage files to Windows File Explorer.</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_desc">Shows server status, transfer speed, and a quick Stop button.</string>
+    <string name="perm_battery_title">Battery Unrestricted (Recommended)</string>
+    <string name="perm_battery_desc">Prevents Android from stopping the server when the screen is locked.</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_granted">Granted</string>
+    <string name="btn_continue">Continue</string>
+
+    <!-- Home -->
+    <string name="status_connected">Connected</string>
+    <string name="status_waiting">Waiting for PC</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="btn_start_server">Start Server</string>
+    <string name="btn_stop_server">Stop Server</string>
+    <string name="label_address">Local Address</string>
+    <string name="label_tap_to_copy">Tap to copy</string>
+    <string name="label_copied">Copied</string>
+    <string name="label_connected_pc">Connected PC</string>
+    <string name="label_none">None</string>
+    <string name="label_transfer_speed">Transfer Speed</string>
+    <string name="label_readonly_mode">Read-Only Mode</string>
+    <string name="label_readonly_desc">Prevent edits or deletions from Windows</string>
+    <string name="btn_pair_new_pc">Pair New PC</string>
+    <string name="banner_perm_revoked">All Files Access was revoked. Grant it again to start the server.</string>
+
+    <!-- Pairing -->
+    <string name="pairing_pin_title">Pairing PIN</string>
+    <string name="pairing_pin_hint">Enter this 6-digit PIN and local address on DriveSync for Windows.</string>
+    <string name="pairing_expires_in">Expires in %1$s</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="sas_dialog_title">Confirm Verification Code</string>
+    <string name="sas_dialog_body">%1$s wants to pair. Make sure this Verification Code matches the code shown on Windows:</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_reject">Reject</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Language</string>
+    <string name="lang_auto">Auto (System)</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="settings_device_name">Device Name</string>
+    <string name="settings_server_port">Server Port</string>
+    <string name="btn_save">Save</string>
+    <string name="settings_paired_pcs">Paired PCs</string>
+    <string name="settings_no_paired_pcs">No PCs paired yet.</string>
+    <string name="btn_remove_device">Remove device</string>
+    <string name="settings_remove_device_confirm">Remove %1$s from this phone? Any active connection to this device will close. You’ll need to pair it again to reconnect.</string>
+    <string name="settings_hidden_folders">Hidden Folders</string>
+    <string name="settings_hidden_default_note">/Android/data and /Android/obb are hidden automatically.</string>
+    <string name="settings_hidden_placeholder">/PrivateFolder</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_remove">Remove</string>
+    <string name="settings_version">Version %1$s</string>
+</resources>

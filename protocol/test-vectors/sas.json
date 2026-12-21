@@ -1,0 +1,31 @@
+{
+  "vectors": [
+    {
+      "name": "standard",
+      "android_cert_der_hex": "647269766573796e632d616e64726f69642d636572742d6465722d7631",
+      "windows_cert_der_hex": "647269766573796e632d77696e646f77732d636572742d6465722d7631",
+      "pin": "100000",
+      "sha256_hex": "107eede1d7eb1e51a6e065f5fc34720846609574377248dd53fdf9e8570fd588",
+      "uint32_be": 276753889,
+      "sas": "753889"
+    },
+    {
+      "name": "high_bit_unsigned_u32",
+      "android_cert_der_hex": "647269766573796e632d616e64726f69642d636572742d6465722d7631",
+      "windows_cert_der_hex": "647269766573796e632d77696e646f77732d636572742d6465722d7631",
+      "pin": "100002",
+      "sha256_hex": "d92ca4bed4dc45a1dfd58b310ed66b5b371c932d57420bb36d982e149aa032e2",
+      "uint32_be": 3643581630,
+      "sas": "581630"
+    },
+    {
+      "name": "leading_zero_pad",
+      "android_cert_der_hex": "647269766573796e632d616e64726f69642d636572742d6465722d7631",
+      "windows_cert_der_hex": "647269766573796e632d77696e646f77732d636572742d6465722d7631",
+      "pin": "100001",
+      "sha256_hex": "4155100ffe974f24dc81b31e20012df83847db338b53e19213c436bb68dd6c50",
+      "uint32_be": 1096093711,
+      "sas": "093711"
+    }
+  ]
+}

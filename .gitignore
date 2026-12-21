@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+local.properties
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+/.private/
+/.aws/
+
+# Build output, caches, and editor files
+.gradle/
+.kotlin/
+**/build/
+.idea/
+*.iml
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/target/
+release-artifacts/
+
+# Keep private project briefs local
+/brief/

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriveSync</string>
+    <string name="clipboard_title">Sinkronisasi Clipboard</string>
+    <string name="clipboard_hint">Aktifkan arah yang sama di PC. Buka DriveSync untuk mengirim salinan baru secara otomatis, atau gunakan Kirim Clipboard dari notifikasi atau Setelan Cepat.</string>
+    <string name="clipboard_phone_to_pc">HP → PC</string>
+    <string name="clipboard_pc_to_phone">PC → HP</string>
+    <string name="clipboard_send">Kirim Clipboard</string>
+    <string name="clipboard_copy">Salin clipboard yang diterima</string>
+    <string name="clipboard_share_confirm">Kirim teks yang dipilih ke PC yang terhubung?</string>
+    <string name="clipboard_sent">Clipboard masuk antrean kirim ke PC.</string>
+    <string name="clipboard_nothing_to_send">Tidak ada item clipboard yang didukung. Salin teks atau gambar baru, lalu coba lagi.</string>
+    <string name="clipboard_pc_unavailable">Windows belum siap menerima. Pastikan drive terpasang dan HP → PC aktif di Windows.</string>
+    <string name="clipboard_copied">Tersalin ke clipboard HP.</string>
+    <string name="clipboard_unavailable">Clipboard tidak tersedia. Periksa koneksi, pengaturan sinkronisasi, dan isi clipboard.</string>
+    <string name="notif_channel_name">Server DriveSync</string>
+    <string name="notif_channel_desc">Status aktif saat server Virtual Drive berjalan</string>
+    <string name="notif_waiting">Menunggu koneksi PC…</string>
+    <string name="notif_connected">Terhubung ke %1$s</string>
+    <string name="notif_speed">Baca %1$s/d · Tulis %2$s/d</string>
+    <string name="notif_stop">Hentikan</string>
+    <string name="notif_permission_revoked">Izin penyimpanan dicabut. Server dihentikan.</string>
+    <string name="stage2_placeholder_status">Inti Server DriveSync siap</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Siapkan DriveSync</string>
+    <string name="onboarding_subtitle">Berikan izin lokal ini agar Windows 11 dapat memasang Penyimpanan Internal lewat Wi-Fi atau Hotspot.</string>
+    <string name="perm_all_files_title">Akses Semua File</string>
+    <string name="perm_all_files_desc">Wajib agar Penyimpanan Internal dapat diakses di Windows File Explorer.</string>
+    <string name="perm_notif_title">Notifikasi</string>
+    <string name="perm_notif_desc">Menampilkan status server, kecepatan transfer, dan tombol Hentikan.</string>
+    <string name="perm_battery_title">Baterai Tanpa Batasan (Disarankan)</string>
+    <string name="perm_battery_desc">Mencegah Android menghentikan server saat layar terkunci.</string>
+    <string name="btn_grant">Izinkan</string>
+    <string name="btn_granted">Aktif</string>
+    <string name="btn_continue">Lanjutkan</string>
+
+    <!-- Home -->
+    <string name="status_connected">Terhubung</string>
+    <string name="status_waiting">Menunggu PC</string>
+    <string name="status_stopped">Berhenti</string>
+    <string name="btn_start_server">Mulai Server</string>
+    <string name="btn_stop_server">Hentikan Server</string>
+    <string name="label_address">Alamat Lokal</string>
+    <string name="label_tap_to_copy">Ketuk untuk salin</string>
+    <string name="label_copied">Disalin</string>
+    <string name="label_connected_pc">PC Terhubung</string>
+    <string name="label_none">Tidak ada</string>
+    <string name="label_transfer_speed">Kecepatan Transfer</string>
+    <string name="label_readonly_mode">Mode Baca-Saja</string>
+    <string name="label_readonly_desc">Cegah perubahan atau penghapusan dari Windows</string>
+    <string name="btn_pair_new_pc">Hubungkan PC Baru</string>
+    <string name="banner_perm_revoked">Izin Akses Semua File dicabut. Izinkan kembali untuk menjalankan server.</string>
+
+    <!-- Pairing -->
+    <string name="pairing_pin_title">PIN Penyandingan</string>
+    <string name="pairing_pin_hint">Masukkan PIN 6-digit dan alamat lokal ini di DriveSync Windows.</string>
+    <string name="pairing_expires_in">Berakhir dalam %1$s</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="sas_dialog_title">Konfirmasi Kode Verifikasi</string>
+    <string name="sas_dialog_body">%1$s ingin terhubung. Pastikan Kode Verifikasi ini sama dengan yang tampil di Windows:</string>
+    <string name="btn_confirm">Setujui</string>
+    <string name="btn_reject">Tolak</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Bahasa</string>
+    <string name="lang_auto">Otomatis (Sistem)</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="settings_device_name">Nama Perangkat</string>
+    <string name="settings_server_port">Port Server</string>
+    <string name="btn_save">Simpan</string>
+    <string name="settings_paired_pcs">PC Tersanding</string>
+    <string name="settings_no_paired_pcs">Belum ada PC yang terhubung.</string>
+    <string name="btn_remove_device">Hapus perangkat</string>
+    <string name="settings_remove_device_confirm">Hapus %1$s dari HP ini? Jika sedang terhubung, koneksinya akan diputus. Kamu perlu menyandingkannya lagi untuk menyambung kembali.</string>
+    <string name="settings_hidden_folders">Folder Tersembunyi</string>
+    <string name="settings_hidden_default_note">/Android/data dan /Android/obb disembunyikan otomatis.</string>
+    <string name="settings_hidden_placeholder">/FolderPribadi</string>
+    <string name="btn_add">Tambah</string>
+    <string name="btn_remove">Hapus</string>
+    <string name="settings_version">Versi %1$s</string>
+</resources>
